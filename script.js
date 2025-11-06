@@ -1,0 +1,2 @@
+document.getElementById('year').textContent = new Date().getFullYear();
+function subscribe(e){e.preventDefault();const form=e.target;const btn=form.querySelector('button');btn.disabled=true;btn.textContent='Sending...';fetch(form.action,{method:'POST',body:new FormData(form),mode:'cors'}).then(r=>{if(r.ok){btn.textContent='Joined';form.reset();alert('Thanks — check your email.')}else{btn.disabled=false;btn.textContent='Join Now';alert('Subscription failed.')}}).catch(()=>{btn.disabled=false;btn.textContent='Join Now';alert('Network error. Try again.');});return false;}

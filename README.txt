@@ -1,0 +1,1 @@
+Assets: logo.svg, favicon.ico

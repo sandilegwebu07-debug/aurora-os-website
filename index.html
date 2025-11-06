@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AURORA-OS — Digital Luxury. Intelligent Design.</title>
+  <meta name="description" content="Aurora-OS — Luxury digital management and AI-powered growth for elite creators."/>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo-wrap">
+      <img src="assets/logo.svg" alt="Aurora-OS logo" class="logo">
+      <div class="brand">
+        <div class="name">AURORA-OS</div>
+        <div class="sub">Digital Luxury. Intelligent Design.</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1 class="hero-title">Where Luxury Meets Intelligence</h1>
+        <p class="hero-lead">Aurora-OS crafts elite digital experiences — premium design, platform publishing, and creator growth.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="https://onlyfans.com/auroraos" target="_blank" rel="noopener">Subscribe Now</a>
+          <a class="btn ghost" href="#join">Join Aurora</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section card-grid">
+      <article class="card">
+        <h3>About</h3>
+        <p>We blend high-end design with practical systems that scale creators and boutique brands. Speed, privacy, and polish.</p>
+      </article>
+      <article class="card">
+        <h3>Philosophy</h3>
+        <p>Design is the signal — strategy is the amplifier. We obsess over conversion, retention, and a premium audience experience.</p>
+      </article>
+    </section>
+
+    <section id="services" class="section services">
+      <h3>Services</h3>
+      <ul>
+        <li>Brand & landing page design</li>
+        <li>Platform publishing (Vercel, GitHub)</li>
+        <li>Creator growth & management</li>
+      </ul>
+    </section>
+
+    <section id="join" class="section join">
+      <h3>Join Aurora</h3>
+      <p>Be first in line for launches, priority strategy calls, and premium growth.</p>
+      <form id="subscribe" action="https://formspree.io/f/xbjvdzln" method="POST" onsubmit="return subscribe(event)">
+        <input type="email" name="email" id="email" placeholder="you@luxemail.com" required>
+        <input type="text" name="name" id="name" placeholder="Your name or brand (optional)">
+        <button class="btn primary" type="submit">Join Now</button>
+      </form>
+      <p class="hint">We respect your privacy — no spam.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h3>Contact</h3>
+      <p>COO: Sandile Gwebu — <a href="mailto:contact@aurora-os.com">contact@aurora-os.com</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© <span id="year"></span> AURORA-OS — All rights reserved.</small>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
